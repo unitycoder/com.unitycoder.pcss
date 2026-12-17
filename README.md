@@ -4,6 +4,23 @@ Percentage-Closer Soft Shadows (PCSS) for Unity URP. Shadows are sharper close t
 
 Works with existing URP Lit materials and uses the main directional light's shadow map. No new materials or renderer features are required.
 
+## Installation
+
+1. In Unity, open **Window > Package Manager**.
+2. Open the **+** / Install menu and select **Install package from git URL**.
+3. Enter the following URL and click Install.
+
+```text
+https://github.com/unitycoder/com.unitycoder.pcss.git
+```
+
+Alternatively, install a release's `.tgz` file using **Install package from tarball**, or extract the source package and use **Install package from disk** with its `package.json`.
+
+Installing the package adds the PCSS tools and runtime component. The URP shader is only modified when you run the installer in the next section.
+
+
+<img width="1958" height="710" alt="image" src="https://github.com/user-attachments/assets/c66c5130-5aba-4b76-abf7-cd80d3c470ec" />
+
 ## Features
 
 - Contact-hardening directional shadows.
@@ -21,20 +38,6 @@ Works with existing URP Lit materials and uses the main directional light's shad
 - Git installed when installing through the Git URL.
 
 The plugin is experimental. Unity Editor import, full shader compilation, and rendering have yet to be verified in Unity. Test in a copy of your project or a clean version-control branch first.
-
-## Installation
-
-1. In Unity, open **Window > Package Manager**.
-2. Open the **+** / Install menu and select **Install package from git URL**.
-3. Enter the following URL and click Install.
-
-```text
-https://github.com/unitycoder/com.unitycoder.pcss.git
-```
-
-Alternatively, install a release's `.tgz` file using **Install package from tarball**, or extract the source package and use **Install package from disk** with its `package.json`.
-
-Installing the package adds the PCSS tools and runtime component. The URP shader is only modified when you run the installer in the next section.
 
 ## Setup
 
