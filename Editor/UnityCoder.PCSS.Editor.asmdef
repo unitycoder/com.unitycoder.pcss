@@ -1,0 +1,9 @@
+{
+  "name": "UnityCoder.PCSS.Editor",
+  "references": [
+    "UnityCoder.PCSS.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

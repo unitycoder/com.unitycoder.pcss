@@ -1,0 +1,13 @@
+{
+  "name": "com.unitycoder.pcss",
+  "version": "0.1.3",
+  "displayName": "UnityCoder PCSS Shadows",
+  "unity": "6000.7",
+  "description": "Contact-hardening directional shadows for Windows URP 17.7. Supports embedded, built-in, registry, and local URP. Run Tools > UnityCoder > PCSS after installation.",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.7.0"
+  },
+  "author": {
+    "name": "UnityCoder"
+  }
+}
